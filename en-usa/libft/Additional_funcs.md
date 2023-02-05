@@ -12,16 +12,16 @@ Used Functions: _malloc_ - _free_ - _write_
 --- 
 
 - [ft_substr](#ft_substr)
-- [ft_strjoin][strjoin]
-- [ft_strtrim][strtrim]
-- [ft_split][split]
-- [ft_itoa][itoa]
-- [ft_strmapi][strmapi]
-- [ft_striteri][striteri]
-- [ft_putchar_fd][putchar_fd]
-- [ft_putstr_fd][putstr_fd]
-- [ft_putendl_fd][putendl_fd]
-- [ft_putnbr_fd][putnbr_fd]
+- [ft_strjoin](#ft_strjoin)
+- [ft_strtrim](#ft_strtrim)
+- [ft_split](#ft_split)
+- [ft_itoa](#ft_itoa)
+- [ft_strmapi](#ft_strmapi)
+- [ft_striteri](#ft_striteri)
+- [ft_putchar_fd](#ft_putchar_fd)
+- [ft_putstr_fd](#ft_putstr_fd)
+- [ft_putendl_fd](#ft_putendl_fd)
+- [ft_putnbr_fd](#ft_putnbr_fd)
 
 <!-- Functions -->
 ## Functions
