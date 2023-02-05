@@ -36,7 +36,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -48,7 +48,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -60,7 +60,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -72,7 +72,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -84,7 +84,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -96,7 +96,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -108,7 +108,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -120,7 +120,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -132,7 +132,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -144,7 +144,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
@@ -156,19 +156,8 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#)
+[Back to up](#Sumary)
 
 ---
 
 <!-- Links -->
-[substr]:<https://github.com/Thfirmin>
-[strjoin]:<https://github.com/Thfirmin>
-[strtrim]:<https://github.com/Thfirmin>
-[split]:<https://github.com/Thfirmin>
-[itoa]:<https://github.com/Thfirmin>
-[strmapi]:<https://github.com/Thfirmin>
-[striteri]:<https://github.com/Thfirmin>
-[putchar_fd]:<https://github.com/Thfirmin>
-[putstr_fd]:<https://github.com/Thfirmin>
-[putendl_fd]:<https://github.com/Thfirmin>
-[putnbr_fd]:<https://github.com/Thfirmin>
