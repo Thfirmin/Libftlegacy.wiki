@@ -36,7 +36,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -48,7 +48,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -60,7 +60,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -72,7 +72,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -84,7 +84,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -96,7 +96,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -108,7 +108,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -120,7 +120,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -132,7 +132,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -144,7 +144,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
@@ -156,7 +156,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up](#Sumary)
+[Back to up](#sumary)
 
 ---
 
