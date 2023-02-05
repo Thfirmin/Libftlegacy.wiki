@@ -11,7 +11,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 --- 
 
-- [ft_substr][#ft_substr]
+- [ft_substr](#ft_substr)
 - [ft_strjoin][strjoin]
 - [ft_strtrim][strtrim]
 - [ft_split][split]
@@ -36,7 +36,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -48,7 +48,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -60,7 +60,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -72,7 +72,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -84,7 +84,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -96,7 +96,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -108,7 +108,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -120,7 +120,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -132,7 +132,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -144,7 +144,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
@@ -156,7 +156,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 #### Uses
 
-[Back to up][#]
+[Back to up](#)
 
 ---
 
