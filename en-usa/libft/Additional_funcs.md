@@ -28,7 +28,7 @@ Used Functions: _malloc_ - _free_ - _write_
 
 ---
 
-### ft_substr
+### **ft_substr**
 
 #### Man
 
