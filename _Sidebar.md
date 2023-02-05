@@ -1,11 +1,13 @@
 # Sumary
 
 ## [Libft][repo]
-*	[English][en-usa]
+*	[English][repo.en-usa]
 
-## [Homepage][home]
+## [Homepage][wiki]
+*	[English][wiki.en-usa]
 
 <!-- Links -->
 [repo]:<https://github.com/Thfirmin/Libft>
 [home]:<https://github.com/Thfirmin/Libft/wiki>
-[en-usa]:<https://github.com/Thfirmin/Libft/blob/main/RDMERouter/README.en.md>
+[repo.en-usa]:<https://github.com/Thfirmin/Libft/blob/main/RDMERouter/README.en.md>
+[wiki.en-usa]:<https://github.com/Thfirmin/Libft/wiki/Intro.en>
