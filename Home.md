@@ -21,4 +21,4 @@ Version: `15`
 
 <!-- Links -->
 [home]:<https://github.com/Thfirmin/Libft>
-[en-usa]:<https://github.com/Libft/wiki/Intro.en>
+[en-usa]:<https://github.com/Thfirmin/Libft/wiki/en-usa/Intro.en.md>
